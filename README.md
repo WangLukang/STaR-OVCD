@@ -2,8 +2,6 @@
 
 **Semantic Transition and Directional Reasoning for Open-Vocabulary Remote Sensing Change Detection**
 
-Lukang Wang, Tairan Liu, Xu Gao, Siyu Chen, Lin Sun, and Wenzhong Shi
-
 STaR-OVCD uses frozen SAM 3 and satellite-pretrained DINOv3 without task-specific training. Continuous Semantic Transition Fusion (CSTF) combines object-level visual change with pixel-level semantic transitions. Direction-aware Class Transition Verification (DCTV) jointly decodes multiple queries using endpoint semantics and directed feature displacement.
 
 This repository contains the paper's inference and evaluation implementation. Download the pretrained weights and public datasets; no private feature cache, fitted task checkpoint or training labels are required.
@@ -123,4 +121,4 @@ The result table above records the paper experiments. The validation document di
 
 We thank the authors of [SAM 3](https://github.com/facebookresearch/sam3), [DINOv3](https://github.com/facebookresearch/dinov3) and [timm](https://github.com/huggingface/pytorch-image-models), and the dataset providers.
 
-The code in this repository is provided under Apache-2.0; see [LICENSE](LICENSE) and [NOTICE](NOTICE). Third-party models, source packages and datasets retain their own terms. See [CITATION.cff](CITATION.cff) for the manuscript title and authors.
+The code in this repository is provided under Apache-2.0; see [LICENSE](LICENSE) and [NOTICE](NOTICE). Third-party models, source packages and datasets retain their own terms.
