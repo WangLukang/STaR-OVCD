@@ -1,0 +1,19 @@
+{
+  "sam3": {
+    "filename": "sam3.pt",
+    "sha256": "9999e2341ceef5e136daa386eecb55cb414446a00ac2b55eb2dfd2f7c3cf8c9e",
+    "url": "https://huggingface.co/facebook/sam3",
+    "revision": "3c879f39826c281e95690f02c7821c4de09afae7"
+  },
+  "dinov3": {
+    "filename": "model.safetensors",
+    "sha256": "8d18337f766102f951ac0ca543a22536f58caeb6b6c33cfef73326f866791286",
+    "url": "https://huggingface.co/timm/vit_large_patch16_dinov3.sat493m",
+    "revision": "ce148bd5ed3de1eb75ebdccafcb2c280bb3e8f7c"
+  },
+  "sam_source": {
+    "repository": "https://github.com/Funny0101/ReA-OVCD.git",
+    "revision": "b94d52cb10a2a0acf9c4a9ee015cceee8fed25d7",
+    "scope": "SAM 3 source only; no ReA change-detection pipeline is invoked"
+  }
+}

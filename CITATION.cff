@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this implementation, please cite the STaR-OVCD manuscript."
+title: "STaR-OVCD: Semantic Transition and Directional Reasoning for Open-Vocabulary Remote Sensing Change Detection"
+type: software
+version: 0.1.0
+repository-code: "https://github.com/WangLukang/STaR-OVCD"
+authors:
+  - family-names: Wang
+    given-names: Lukang
+  - family-names: Liu
+    given-names: Tairan
+  - family-names: Gao
+    given-names: Xu
+  - family-names: Chen
+    given-names: Siyu
+  - family-names: Sun
+    given-names: Lin
+  - family-names: Shi
+    given-names: Wenzhong

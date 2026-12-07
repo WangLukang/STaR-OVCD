@@ -1,0 +1,118 @@
+{
+  "building": {
+    "groups": [
+      [
+        "ground",
+        "road",
+        "vegetation"
+      ],
+      [
+        "building",
+        "roof",
+        "house"
+      ]
+    ],
+    "proposals": [
+      "building",
+      "rooftop",
+      "house",
+      "urban structure"
+    ]
+  },
+  "second": {
+    "classes": [
+      "water",
+      "surface",
+      "low_vegetation",
+      "tree",
+      "building",
+      "playground"
+    ],
+    "groups": [
+      [
+        "background"
+      ],
+      [
+        "water",
+        "river",
+        "lake",
+        "pond",
+        "reservoir",
+        "stream"
+      ],
+      [
+        "bare ground",
+        "bare soil",
+        "barren",
+        "dirt",
+        "sand"
+      ],
+      [
+        "low vegetation",
+        "grass",
+        "lawn",
+        "shrub",
+        "grassland",
+        "meadow"
+      ],
+      [
+        "tree",
+        "trees",
+        "forest",
+        "woodland",
+        "canopy",
+        "grove"
+      ],
+      [
+        "building",
+        "roof",
+        "house",
+        "structure"
+      ],
+      [
+        "sports field",
+        "running track",
+        "athletic track",
+        "stadium"
+      ]
+    ],
+    "proposals": {
+      "water": [
+        "water",
+        "river",
+        "lake",
+        "pond"
+      ],
+      "surface": [
+        "bare ground",
+        "bare soil",
+        "barren",
+        "dirt"
+      ],
+      "low_vegetation": [
+        "low vegetation",
+        "grass",
+        "lawn",
+        "shrub"
+      ],
+      "tree": [
+        "tree",
+        "trees",
+        "forest",
+        "woodland"
+      ],
+      "building": [
+        "building",
+        "roof",
+        "house",
+        "structure"
+      ],
+      "playground": [
+        "sports field",
+        "running track",
+        "athletic track",
+        "stadium"
+      ]
+    }
+  }
+}

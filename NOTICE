@@ -1,0 +1,13 @@
+STaR-OVCD
+Copyright 2026 the STaR-OVCD authors.
+
+star_ovcd/threshold.py incorporates an adaptation of Jonathan T. Barron's
+Generalized Histogram Thresholding reference implementation (Copyright 2020
+Google LLC), licensed under Apache-2.0. Its source header describes the changes.
+The empirical variance prior and inclusive cutoff follow the authors' HEC-CD
+implementation.
+
+SAM 3, DINOv3, timm and benchmark datasets are external dependencies with their
+own licenses. Model weights and dataset files are not redistributed here.
+The pinned SAM source is fetched separately from ReA-OVCD; the ReA detection,
+refinement and evaluation pipeline is not included or executed.

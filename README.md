@@ -124,4 +124,3 @@ The result table above records the paper experiments. The validation document di
 We thank the authors of [SAM 3](https://github.com/facebookresearch/sam3), [DINOv3](https://github.com/facebookresearch/dinov3), [timm](https://github.com/huggingface/pytorch-image-models), [ReA-OVCD](https://github.com/Funny0101/ReA-OVCD), [SegEarth-OV3](https://github.com/earth-insights/SegEarth-OV-3) and [GHT](https://github.com/jonbarron/hist_thresh), and the dataset providers.
 
 The code in this repository is provided under Apache-2.0; see [LICENSE](LICENSE) and [NOTICE](NOTICE). Third-party models, source packages and datasets retain their own terms. See [CITATION.cff](CITATION.cff) for the manuscript title and authors.
-

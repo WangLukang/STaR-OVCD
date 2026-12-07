@@ -1,0 +1,13 @@
+{
+  "levir": 81,
+  "whu": 74,
+  "s2looking": 64,
+  "second": {
+    "water": 81,
+    "surface": 65,
+    "low_vegetation": 66,
+    "tree": 57,
+    "building": 69,
+    "playground": 60
+  }
+}
